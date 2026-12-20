@@ -1,0 +1,30 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+.env.local
+
+# Local SQLite runtime files & backups (database auto-seeds from data/ps2_mock_company/)
+database/database.db-wal
+database/database.db-shm
+database/backups/
+*.db-journal
+
+# Uploaded user documents (keep folder via .gitkeep)
+uploads/quotations/
+uploads/vendor_docs/
+uploads/*
+!uploads/.gitkeep
+
+# Optional local nested copies & OS files
+Meridian-ProcureAI/
+*.log
+.DS_Store
+Thumbs.db
